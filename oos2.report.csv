@@ -1,0 +1,2 @@
+name,direction,status,factor_id,run_id,rank_ic,ic_mean,ic_ir,ic_p_value,monotonicity,long_excess_pct,turnover_pct,annual_cost_pct,net_excess_pct,long_sharpe,long_max_drawdown_pct,long_monthly_win_rate_pct,raw_result,error
+O13,1,completed,6ad47d529e9d797cfb2d4a76,6ad47d5ccd820fa2a40ab3fb,0.0792,0.0382,0.2996,0.0000,0.78,5.14,33.92,10.257408,-5.117408,0.473,42.09,60.0,oos2.results\6ad47d5ccd820fa2a40ab3fb.json,

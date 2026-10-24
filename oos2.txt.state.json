@@ -1,0 +1,21 @@
+{
+ "O13": {
+  "spec": "80a1e72734e5d28f",
+  "factor_id": "6ad47d529e9d797cfb2d4a76",
+  "run_id": "6ad47d5ccd820fa2a40ab3fb",
+  "raw_result": "oos2.results\\6ad47d5ccd820fa2a40ab3fb.json",
+  "metrics": {
+   "ic_mean": "0.0382",
+   "rank_ic": "0.0792",
+   "ic_ir": "0.2996",
+   "ic_p_value": "0.0000",
+   "monotonicity": "0.78",
+   "long_excess": 5.14,
+   "short_excess": -35.74,
+   "turnover": 33.92,
+   "long_sharpe": 0.473,
+   "long_max_drawdown": 42.09,
+   "long_monthly_win_rate": 60.0
+  }
+ }
+}

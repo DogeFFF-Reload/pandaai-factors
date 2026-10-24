@@ -1,0 +1,44 @@
+{
+ "success": true,
+ "status": "SUCCESS",
+ "factor_id": "6ad476f4cd820fa2a40ab2fe",
+ "factor_run_id": "6ad476fdcd820fa2a40ab2ff",
+ "duration_seconds": 68.032,
+ "start_time": "2026-10-18T15:36:29.686000",
+ "end_time": "2026-10-18T15:37:37.718000",
+ "output": [
+  {
+   "node_id": "300e12f5-4814-44c2-9810-c95a4567283c",
+   "node_title": "因子分析",
+   "node_output": {
+    "task_id": "f826ab04ecb54fcc8fe3539193a03e9e"
+   }
+  }
+ ],
+ "billing": {
+  "balance": 446.2391184,
+  "deducted": 4.0,
+  "status": "ok"
+ },
+ "results": {
+  "status": 2,
+  "duration_seconds": 67.950669,
+  "start_time": "2026-10-18T15:36:29.686000",
+  "end_time": "2026-10-18T15:37:37.718000",
+  "nodes": {
+   "37b2bcd0-a5b5-4cf4-9b92-2df8ac12eb10": {
+    "formulas": "MA((HIGH-MAX(OPEN,CLOSE))/CLOSE,20)"
+   },
+   "2ce70633-ddee-4d63-b106-f6e4e49d9085": {
+    "factor": null
+   },
+   "300e12f5-4814-44c2-9810-c95a4567283c": {
+    "task_id": "f826ab04ecb54fcc8fe3539193a03e9e"
+   },
+   "25c44d05-55f2-450a-a696-3fd21f080754": {
+    "result_json": "{\n  \"factor_data_analysis\": [\n    {\n      \"indicator\": \"IC_mean\",\n      \"factor1\": \"-0.0218\"\n    },\n    {\n      \"indicator\": \"Rank_IC\",\n      \"factor1\": \"-0.0718\"\n    },\n    {\n      \"indicator\": \"IC_std\",\n      \"factor1\": \"0.1634\"\n    },\n    {\n      \"indicator\": \"IC_IR\",\n      \"factor1\": \"-0.1337\"\n    },\n    {\n      \"indicator\": \"IR\",\n      \"factor1\": \"-1.5129\"\n    },\n    {\n      \"indicator\": \"P(IC<-0.02)\",\n      \"factor1\": \"47.93%\"\n    },\n    {\n      \"indicator\": \"P(IC>0.02)\",\n      \"factor1\": \"40.91%\"\n    },\n    {\n      \"indicator\": \"t统计量\",\n      \"factor1\": \"-2.0815\"\n    },\n    {\n      \"indicator\": \"p-value\",\n      \"factor1\": \"0.0384\"\n    },\n    {\n      \"indicator\": \"单调性\",\n      \"factor1\": \"0.66\"\n    }\n  ],\n  \"group_return_analysis\": [\n    {\n      \"group\": \"分组1\",\n      \"annualizedReturn\": \"10.72%\",\n      \"excessAnnualized\": \"-0.65%\",\n      \"maxDrawdown\": \"21.16%\",\n      \"excessMaxDrawdown\": \"37.59%\",\n      \"annualizedVolatility\": \"16.70%\",\n      \"excessAnnualizedVolatility\": \"12.71%\",\n      \"turnoverRate\": \"26.17%\",\n      \"monthlyWinRate\": \"60.66%\",\n      \"excessMonthlyWinRate\": \"47.54%\",\n      \"trackingError\": \"0.0179\",\n      \"sharpeRatio\": \"0.4924\",\n      \"informationRatio\": \"-0.0522\"\n    },\n    {\n      \"group\": \"分组2\",\n      \"annualizedReturn\": \"15.85%\",\n      \"excessAnnualized\": \"4.46%\",\n      \"maxDrawdown\": \"22.19%\",\n      \"excessMaxDrawdown\": \"19.14%\",\n      \"annualizedVolatility\": \"19.92%\",\n      \"excessAnnualizedVolatility\": \"9.35%\",\n      \"turnoverRate\": \"54.26%\",\n      \"monthlyWinRate\": \"62.30%\",\n      \"excessMonthlyWinRate\": \"54.10%\",\n      \"trackingError\": \"0.0132\",\n      \"sharpeRatio\": \"0.6702\",\n      \"informationRatio\": \"0.4771\"\n    },\n    {\n      \"group\": \"分组3\",\n      \"annualizedReturn\": \"15.71%\",\n      \"excessAnnualized\": \"4.32%\",\n      \"maxDrawdown\": \"24.46%\",\n      \"excessMaxDrawdown\": \"16.05%\",\n      \"annualizedVolatility\": \"21.47%\",\n      \"excessAnnualizedVolatility\": \"7.10%\",\n      \"turnoverRate\": \"63.98%\",\n      \"monthlyWinRate\": \"59.02%\",\n      \"excessMonthlyWinRate\": \"60.66%\",\n      \"trackingError\": \"0.0101\",\n      \"sharpeRatio\": \"0.6149\",\n      \"informationRatio\": \"0.6084\"\n    },\n    {\n      \"group\": \"分组4\",\n      \"annualizedReturn\": \"16.01%\",\n      \"excessAnnualized\": \"4.62%\",\n      \"maxDrawdown\": \"26.93%\",\n      \"excessMaxDrawdown\": \"12.01%\",\n      \"annualizedVolatility\": \"22.76%\",\n      \"excessAnnualizedVolatility\": \"5.29%\",\n      \"turnoverRate\": \"67.96%\",\n      \"monthlyWinRate\": \"60.66%\",\n      \"excessMonthlyWinRate\": \"62.30%\",\n      \"trackingError\": \"0.0075\",\n      \"sharpeRatio\": \"0.5935\",\n      \"informationRatio\": \"0.8736\"\n    },\n    {\n      \"group\": \"分组5\",\n      \"annualizedReturn\": \"15.98%\",\n      \"excessAnnualized\": \"4.59%\",\n      \"maxDrawdown\": \"27.73%\",\n      \"excessMaxDrawdown\": \"9.00%\",\n      \"annualizedVolatility\": \"24.43%\",\n      \"excessAnnualizedVolatility\": \"3.37%\",\n      \"turnoverRate\": \"69.82%\",\n      \"monthlyWinRate\": \"60.66%\",\n      \"excessMonthlyWinRate\": \"67.21%\",\n      \"trackingError\": \"0.0048\",\n      \"sharpeRatio\": \"0.5519\",\n      \"informationRatio\": \"1.3651\"\n    },\n    {\n      \"group\": \"分组6\",\n      \"annualizedReturn\": \"12.99%\",\n      \"excessAnnualized\": \"1.60%\",\n      \"maxDrawdown\": \"31.91%\",\n      \"excessMaxDrawdown\": \"5.22%\",\n      \"annualizedVolatility\": \"25.44%\",\n      \"excessAnnualizedVolatility\": \"3.00%\",\n      \"turnoverRate\": \"69.85%\",\n      \"monthlyWinRate\": \"55.74%\",\n      \"excessMonthlyWinRate\": \"52.46%\",\n      \"trackingError\": \"0.0042\",\n      \"sharpeRatio\": \"0.4122\",\n      \"informationRatio\": \"0.5330\"\n    },\n    {\n      \"group\": \"分组7\",\n      \"annualizedReturn\": \"13.75%\",\n      \"excessAnnualized\": \"2.36%\",\n      \"maxDrawdown\": \"33.13%\",\n      \"excessMaxDrawdown\": \"4.87%\",\n      \"annualizedVolatility\": \"27.20%\",\n      \"excessAnnualizedVolatility\": \"4.21%\",\n      \"turnoverRate\": \"68.21%\",\n      \"monthlyWinRate\": \"57.38%\",\n      \"excessMonthlyWinRate\": \"55.74%\",\n      \"trackingError\": \"0.0060\",\n      \"sharpeRatio\": \"0.4135\",\n      \"informationRatio\": \"0.5605\"\n    },\n    {\n      \"group\": \"分组8\",\n      \"annualizedReturn\": \"11.59%\",\n      \"excessAnnualized\": \"0.20%\",\n      \"maxDrawdown\": \"36.90%\",\n      \"excessMaxDrawdown\": \"14.67%\",\n      \"annualizedVolatility\": \"28.71%\",\n      \"excessAnnualizedVolatility\": \"6.43%\",\n      \"turnoverRate\": \"64.00%\",\n      \"monthlyWinRate\": \"57.38%\",\n      \"excessMonthlyWinRate\": \"50.82%\",\n      \"trackingError\": \"0.0091\",\n      \"sharpeRatio\": \"0.3167\",\n      \"informationRatio\": \"0.0319\"\n    },\n    {\n      \"group\": \"分组9\",\n      \"annualizedReturn\": \"6.76%\",\n      \"excessAnnualized\": \"-4.61%\",\n      \"maxDrawdown\": \"51.32%\",\n      \"excessMaxDrawdown\": \"29.26%\",\n      \"annualizedVolatility\": \"31.14%\",\n      \"excessAnnualizedVolatility\": \"9.99%\",\n      \"turnoverRate\": \"54.68%\",\n      \"monthlyWinRate\": \"59.02%\",\n      \"excessMonthlyWinRate\": \"47.54%\",\n      \"trackingError\": \"0.0141\",\n      \"sharpeRatio\": \"0.1369\",\n      \"informationRatio\": \"-0.4628\"\n    },\n    {\n      \"group\": \"分组10\",\n      \"annualizedReturn\": \"-6.14%\",\n      \"excessAnnualized\": \"-17.53%\",\n      \"maxDrawdown\": \"95.96%\",\n      \"excessMaxDrawdown\": \"90.09%\",\n      \"annualizedVolatility\": \"36.12%\",\n      \"excessAnnualizedVolatility\": \"17.13%\",\n      \"turnoverRate\": \"25.69%\",\n      \"monthlyWinRate\": \"52.46%\",\n      \"excessMonthlyWinRate\": \"36.07%\",\n      \"trackingError\": \"0.0244\",\n      \"sharpeRatio\": \"-0.2395\",\n      \"informationRatio\": \"-1.0241\"\n    },\n    {\n      \"group\": \"多空组合\",\n      \"annualizedReturn\": \"16.88%\",\n      \"excessAnnualized\": \"16.88%\",\n      \"maxDrawdown\": \"54.87%\",\n      \"excessMaxDrawdown\": \"54.87%\",\n      \"annualizedVolatility\": \"28.60%\",\n      \"excessAnnualizedVolatility\": \"28.60%\",\n      \"turnoverRate\": \"25.93%\",\n      \"monthlyWinRate\": \"55.74%\",\n      \"excessMonthlyWinRate\": \"55.74%\",\n      \"trackingError\": \"0.0405\",\n      \"sharpeRatio\": \"0.5027\",\n      \"informationRatio\": \"0.5901\"\n    },\n    {\n      \"group\": \"多空组合2\",\n      \"annualizedReturn\": \"9.09%\",\n      \"excessAnnualized\": \"9.09%\",\n      \"maxDrawdown\": \"42.30%\",\n      \"excessMaxDrawdown\": \"42.30%\",\n      \"annualizedVolatility\": \"19.08%\",\n      \"excessAnnualizedVolatility\": \"19.08%\",\n      \"turnoverRate\": \"54.47%\",\n      \"monthlyWinRate\": \"50.82%\",\n      \"excessMonthlyWinRate\": \"50.82%\",\n      \"trackingError\": \"0.0270\",\n      \"sharpeRatio\": \"0.3452\",\n      \"informationRatio\": \"0.4762\"\n    }\n  ],\n  \"status\": \"ok\"\n}"
+   }
+  },
+  "factor_analysis": null
+ }
+}

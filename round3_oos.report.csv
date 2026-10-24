@@ -1,0 +1,3 @@
+name,direction,status,factor_id,run_id,rank_ic,ic_mean,ic_ir,ic_p_value,monotonicity,long_excess_pct,turnover_pct,annual_cost_pct,net_excess_pct,long_sharpe,long_max_drawdown_pct,long_monthly_win_rate_pct,raw_result,error
+P1,1,completed,6ad47e71cd820fa2a40ab431,6ad47e7b812a2a13b964767c,0.0657,0.0295,0.2473,0.0002,0.79,1.72,21.69,6.559056,-4.839056,0.3013,41.15,56.67,round3_oos.results\6ad47e7b812a2a13b964767c.json,
+P2,1,completed,6ad47efab8f0d75493c87d3e,6ad47f01812a2a13b96476a3,0.0625,0.0251,0.1977,0.0023,0.75,-0.45,19.37,5.857488,-6.307488,0.1969,39.37,51.67,round3_oos.results\6ad47f01812a2a13b96476a3.json,

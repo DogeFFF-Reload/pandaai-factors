@@ -1,0 +1,38 @@
+{
+ "success": true,
+ "status": "SUCCESS",
+ "factor_id": "6ad48552b8f0d75493c87dde",
+ "factor_run_id": "6ad4855ab8f0d75493c87ddf",
+ "duration_seconds": 64.375,
+ "start_time": "2026-10-18T16:37:46.125000",
+ "end_time": "2026-10-18T16:38:50.500000",
+ "output": [
+  {
+   "node_id": "300e12f5-4814-44c2-9810-c95a4567283c",
+   "node_title": "因子分析",
+   "node_output": {
+    "task_id": "1a4a6b09c7ef4dac86a8af81f9ac4662"
+   }
+  }
+ ],
+ "billing": {
+  "balance": 390.2391184,
+  "deducted": 4.0,
+  "status": "ok"
+ },
+ "results": {
+  "status": 2,
+  "duration_seconds": 64.289914,
+  "start_time": "2026-10-18T16:37:46.125000",
+  "end_time": "2026-10-18T16:38:50.500000",
+  "nodes": {
+   "0babd4f5-e09a-458c-8cc8-81c461b6701a": {
+    "formulas": "STD(RETURNS(CLOSE,1),60)"
+   },
+   "8f9a3ec3-a3e2-4991-bee4-f2d9e4898390": {
+    "factor": null
+   }
+  },
+  "factor_analysis": null
+ }
+}

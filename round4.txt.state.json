@@ -1,0 +1,88 @@
+{
+ "Q1": {
+  "spec": "a0b905e600a50414",
+  "factor_id": "6ad480a62d2f6998fc1c3c93",
+  "run_id": "6ad480af812a2a13b9647704",
+  "raw_result": "round4.results\\6ad480af812a2a13b9647704.json",
+  "metrics": {
+   "ic_mean": "-0.0080",
+   "rank_ic": "-0.0043",
+   "ic_ir": "-0.1186",
+   "ic_p_value": "0.0661",
+   "monotonicity": "0.89",
+   "long_excess": -11.58,
+   "short_excess": 4.22,
+   "turnover": 1.78,
+   "long_sharpe": -0.1061,
+   "long_max_drawdown": 51.51,
+   "long_monthly_win_rate": 45.9
+  }
+ },
+ "Q2": {
+  "spec": "ac5acb142dde6cdc",
+  "factor_id": "6ad4812fb8f0d75493c87d7b",
+  "run_id": "6ad48136812a2a13b9647727",
+  "raw_result": "round4.results\\6ad48136812a2a13b9647727.json",
+  "metrics": {
+   "ic_mean": "-0.0077",
+   "rank_ic": "-0.0075",
+   "ic_ir": "-0.0918",
+   "ic_p_value": "0.1543",
+   "monotonicity": "0.65",
+   "long_excess": -4.92,
+   "short_excess": 0.91,
+   "turnover": 0.79,
+   "long_sharpe": 0.1732,
+   "long_max_drawdown": 38.54,
+   "long_monthly_win_rate": 55.74
+  }
+ },
+ "Q3": {
+  "spec": "712b1045692776fa",
+  "factor_id": "6ad481a3812a2a13b9647737",
+  "error": "run: 因子分析执行失败（无详细错误信息）"
+ },
+ "Q4": {
+  "spec": "c44a4a29e5e531bc",
+  "factor_id": "6ad481c29e9d797cfb2d4add",
+  "run_id": "6ad481cb2d2f6998fc1c3c9c",
+  "raw_result": "round4.results\\6ad481cb2d2f6998fc1c3c9c.json",
+  "metrics": {
+   "ic_mean": "-0.0017",
+   "rank_ic": "-0.0036",
+   "ic_ir": "-0.0453",
+   "ic_p_value": "0.4809",
+   "monotonicity": "0.90",
+   "long_excess": -4.27,
+   "short_excess": 4.33,
+   "turnover": 3.8,
+   "long_sharpe": 0.1611,
+   "long_max_drawdown": 42.57,
+   "long_monthly_win_rate": 52.46
+  }
+ },
+ "Q5": {
+  "spec": "bad5958f2254b5e3",
+  "factor_id": "6ad482539e9d797cfb2d4b08",
+  "run_id": "6ad4825b45ce44aed9d185c7",
+  "raw_result": "round4.results\\6ad4825b45ce44aed9d185c7.json",
+  "metrics": {
+   "ic_mean": "-0.0037",
+   "rank_ic": "-0.0063",
+   "ic_ir": "-0.0710",
+   "ic_p_value": "0.2698",
+   "monotonicity": "0.40",
+   "long_excess": -3.66,
+   "short_excess": 0.21,
+   "turnover": 2.94,
+   "long_sharpe": 0.207,
+   "long_max_drawdown": 53.01,
+   "long_monthly_win_rate": 54.1
+  }
+ },
+ "Q6": {
+  "spec": "e56737e2b39d6d2e",
+  "factor_id": "6ad482db9e9d797cfb2d4b27",
+  "error": "run: 因子分析执行失败（无详细错误信息）"
+ }
+}

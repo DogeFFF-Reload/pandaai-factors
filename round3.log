@@ -1,0 +1,14 @@
+[1/2] H1: net -2.39%
+[2/2] H2: net -6.22%
+
+name                          IC_mean  Rank_IC    IC_p   mono    long%   turn%   cost%     net%
+-----------------------------------------------------------------------------------------------
+H1                             0.0283   0.0781  0.0022   0.85     3.61   19.84    6.00    -2.39
+H2                             0.0163   0.0633  0.0814   0.71    -1.09   16.95    5.13    -6.22
+
+long% is the excess return of the direction-selected, equal-weighted extreme 1/10; net% subtracts annual turnover cost at 0.30% one-way (buy and sell are counted separately).
+IC_p is the p-value of the IC_mean t-statistic. Rank_IC has no p-value of its own.
+
+tested 24 candidates in this study -> multiple-testing threshold p < 0.0021
+saved report: round3.report.md
+saved table: round3.report.csv

@@ -1,0 +1,51 @@
+{
+ "R01": {
+  "spec": "77acf042970b6ddc",
+  "factor_id": "6ad48552b8f0d75493c87dde",
+  "run_id": "6ad4855ab8f0d75493c87ddf",
+  "raw_result": "round5.results\\6ad4855ab8f0d75493c87ddf.json",
+  "error": "result: fewer than two group rows returned"
+ },
+ "R02": {
+  "spec": "ccf89cc91bcfbf3d",
+  "factor_id": "6ad485c345ce44aed9d185e9",
+  "run_id": "6ad485cb9e9d797cfb2d4b44",
+  "raw_result": "round5.results\\6ad485cb9e9d797cfb2d4b44.json",
+  "metrics": {
+   "ic_mean": "-0.0218",
+   "rank_ic": "-0.0490",
+   "ic_ir": "-0.1482",
+   "ic_p_value": "0.0219",
+   "monotonicity": "0.54",
+   "long_excess": -2.94,
+   "short_excess": -17.58,
+   "turnover": 4.8,
+   "long_sharpe": 0.3729,
+   "long_max_drawdown": 20.78,
+   "long_monthly_win_rate": 54.1
+  }
+ },
+ "R03": {
+  "spec": "c6bcf8bbed0cbadb",
+  "factor_id": "6ad4866d812a2a13b9647769",
+  "run_id": "6ad486756ee632ca3f97d72d",
+  "raw_result": "round5.results\\6ad486756ee632ca3f97d72d.json",
+  "metrics": {
+   "ic_mean": "-0.0203",
+   "rank_ic": "-0.0400",
+   "ic_ir": "-0.3411",
+   "ic_p_value": "0.0000",
+   "monotonicity": "0.89",
+   "long_excess": 6.57,
+   "short_excess": -13.86,
+   "turnover": 48.27,
+   "long_sharpe": 0.6605,
+   "long_max_drawdown": 26.11,
+   "long_monthly_win_rate": 62.3
+  }
+ },
+ "R04": {
+  "spec": "a3cad041d84307e5",
+  "factor_id": "6ad486ea812a2a13b9647774"
+ }
+}

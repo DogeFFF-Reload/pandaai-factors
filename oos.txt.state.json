@@ -1,0 +1,40 @@
+{
+ "O04": {
+  "spec": "c2e07d5a6558e3e7",
+  "factor_id": "6ad47c06812a2a13b964761c",
+  "run_id": "6ad47c0f812a2a13b964761d",
+  "raw_result": "oos.results\\6ad47c0f812a2a13b964761d.json",
+  "metrics": {
+   "ic_mean": "0.0112",
+   "rank_ic": "0.0231",
+   "ic_ir": "0.1397",
+   "ic_p_value": "0.0307",
+   "monotonicity": "0.96",
+   "long_excess": 4.7,
+   "short_excess": -7.58,
+   "turnover": 29.3,
+   "long_sharpe": 0.3558,
+   "long_max_drawdown": 44.05,
+   "long_monthly_win_rate": 61.67
+  }
+ },
+ "O11": {
+  "spec": "6abea6dda2833cd9",
+  "factor_id": "6ad47c802d2f6998fc1c3be3",
+  "run_id": "6ad47c86cd820fa2a40ab3c4",
+  "raw_result": "oos.results\\6ad47c86cd820fa2a40ab3c4.json",
+  "metrics": {
+   "ic_mean": "0.0101",
+   "rank_ic": "0.0308",
+   "ic_ir": "0.0811",
+   "ic_p_value": "0.2179",
+   "monotonicity": "0.95",
+   "long_excess": 2.05,
+   "short_excess": -10.71,
+   "turnover": 4.6,
+   "long_sharpe": 0.2437,
+   "long_max_drawdown": 38.87,
+   "long_monthly_win_rate": 52.63
+  }
+ }
+}
